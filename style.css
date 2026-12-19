@@ -57,9 +57,10 @@ h2 {
 }
 
 .cake {
-    font-size: 100px;
-    margin: 25px 0;
-    animation: bounce 2s infinite ease-in-out;
+    font-size: 115px;
+    margin: 30px 0;
+    animation: bounce 3s infinite ease-in-out;
+    filter: drop-shadow(0 0 22px rgba(231, 199, 124, 0.5));
 }
 
 .name {
