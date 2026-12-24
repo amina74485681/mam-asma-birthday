@@ -58,139 +58,162 @@ h2 {
 
 
 
-/* MINIMAL ELEGANT BIRTHDAY CAKE */
+
+/* SMALL REALISTIC BAKERY CAKE */
 
 .cake-container {
     position: relative;
-    width: 320px;
+    width: 260px;
     max-width: 100%;
-    height: 330px;
-    margin: 30px auto 10px;
+    height: 250px;
+    margin: 20px auto 5px;
     animation: cakeFloat 4s ease-in-out infinite;
+    filter: drop-shadow(0 12px 12px rgba(0,0,0,.25));
 }
 
 .math-symbols {
     position: absolute;
     top: 0;
     width: 100%;
-    color: #d9bd83;
-    font-size: 23px;
-    letter-spacing: 20px;
+    color: #d8bd87;
+    font-size: 19px;
+    letter-spacing: 18px;
     white-space: nowrap;
 }
 
 .candles {
     position: absolute;
-    top: 65px;
+    top: 43px;
     left: 50%;
     transform: translateX(-50%);
     display: flex;
-    gap: 35px;
-    z-index: 4;
+    gap: 27px;
+    z-index: 5;
 }
 
 .candle {
-    width: 10px;
-    height: 48px;
-    border-radius: 4px;
-    background: linear-gradient(
-        90deg, #d8bd87, #fff9eb, #e5d2a8
+    width: 8px;
+    height: 42px;
+    border-radius: 3px;
+    background: repeating-linear-gradient(
+        45deg,
+        #fffaf0 0 6px,
+        #e3d1ad 6px 9px
     );
     position: relative;
 }
 
 .flame {
     position: absolute;
-    width: 12px;
-    height: 19px;
-    top: -23px;
+    width: 10px;
+    height: 17px;
+    top: -20px;
     left: -1px;
     border-radius: 50% 50% 45% 45%;
     background: linear-gradient(
-        #fff5c5, #ffc45d, #e98b38
+        #fff8cb,
+        #ffc46a,
+        #ed8c39
     );
-    box-shadow: 0 0 12px rgba(255,190,85,.5);
-    animation: flicker 1s infinite alternate;
+    box-shadow: 0 0 12px rgba(255,190,90,.55);
+    animation: flicker .8s infinite alternate;
 }
 
 .cake-top {
     position: absolute;
-    top: 125px;
+    top: 98px;
     left: 50%;
     transform: translateX(-50%);
-    width: 240px;
-    height: 48px;
+    width: 175px;
+    height: 37px;
     border-radius: 50%;
-    background: #fff9ed;
-    border: 2px solid #d8bd87;
+    background: linear-gradient(
+        180deg,
+        #fffdf7,
+        #f0e4cf
+    );
+    border: 2px solid #d6bd8b;
     z-index: 3;
 }
 
 .cake-middle {
     position: absolute;
-    top: 145px;
+    top: 116px;
     left: 50%;
     transform: translateX(-50%);
-    width: 250px;
-    height: 85px;
-    border-radius: 15px 15px 20px 20px;
+    width: 185px;
+    height: 57px;
+    border-radius: 10px 10px 15px 15px;
     background: linear-gradient(
-        120deg, #fffaf0, #eee0c7
+        110deg,
+        #fffaf0,
+        #eadcc3,
+        #fffaf0
     );
-    border-bottom: 5px solid #d1b47c;
+    border-bottom: 4px solid #cdb384;
     display: flex;
-    align-items: center;
     justify-content: center;
-    color: #98784c;
-    font-size: 23px;
-    letter-spacing: 7px;
+    align-items: center;
+    color: #96764a;
+    font-size: 18px;
+    letter-spacing: 5px;
+    box-shadow: inset 0 4px 8px rgba(255,255,255,.7);
 }
 
 .cake-middle::after {
     content: "·  ·  ·  ·  ·";
     position: absolute;
-    bottom: 10px;
-    font-size: 16px;
-    letter-spacing: 13px;
-    color: #c5a66e;
+    bottom: 7px;
+    color: #c3a574;
+    font-size: 12px;
+    letter-spacing: 10px;
 }
 
 .cake-bottom {
     position: absolute;
-    top: 225px;
+    top: 170px;
     left: 50%;
     transform: translateX(-50%);
-    width: 290px;
-    height: 90px;
-    border-radius: 18px 18px 22px 22px;
+    width: 220px;
+    height: 65px;
+    border-radius: 12px 12px 17px 17px;
     background: linear-gradient(
-        120deg, #fff9ed, #e5d0a8
+        110deg,
+        #fff9eb,
+        #e5d1ad,
+        #fff8e9
     );
-    border-bottom: 6px solid #b99860;
+    border-bottom: 5px solid #b89b69;
     display: flex;
-    align-items: center;
     justify-content: center;
-    color: #876943;
-    font-size: 23px;
+    align-items: center;
+    color: #866944;
+    font-size: 18px;
     font-weight: bold;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
+    box-shadow:
+        inset 0 4px 8px rgba(255,255,255,.6),
+        0 7px 12px rgba(0,0,0,.15);
 }
 
 .cake-bottom::before {
     content: "";
     position: absolute;
     top: 0;
-    width: 90%;
+    width: 85%;
     height: 2px;
-    background: #d4b77d;
+    background: #d2b77f;
 }
 
-@media (max-width: 380px) {
-    .cake-container {
-        transform: scale(.88);
-        margin: 10px auto;
+@keyframes cakeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
     }
 }
+
 
 #wishMessage[hidden] {
     display: none;
